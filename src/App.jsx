@@ -79,12 +79,12 @@ export default function App() {
               ease: 'power2.inOut'
             });
             gsap.to(counter, {
-              innerHTML: percent,
+              textContent: percent,
               duration: 1.5,
-              snap: { innerHTML: 1 },
+              snap: { textContent: 1 },
               ease: 'power2.inOut',
               onUpdate: function() {
-                counter.innerHTML = Math.round(this.targets()[0].innerHTML) + '%';
+                counter.textContent = Math.round(this.targets()[0].textContent) + '%';
               }
             });
           }
